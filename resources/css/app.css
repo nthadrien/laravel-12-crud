@@ -1,0 +1,89 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size:15px;
+    @apply bg-gray-100 text-gray-800;
+}
+
+header {
+    @apply bg-white p-3;
+
+    nav {
+        @apply justify-between flex items-center gap-5 max-w-screen-lg px-8 mx-auto
+    }
+}
+
+.container {
+    @apply max-w-screen-lg mx-auto px-4 py-4 my-3;
+}
+
+ul {
+    @apply my-8;
+
+    li {
+        @apply my-1;
+    }
+}
+
+p {
+    @apply my-2;
+}
+
+h1, h2 , h3 {
+    @apply font-bold my-4;
+}
+
+h1 {
+    @apply text-2xl text-red-500 my-2;
+}
+
+h2 {
+    @apply text-xl
+}
+
+h3 {
+    @apply text-lg
+}
+
+.card {
+    @apply bg-white rounded border border-gray-100 px-3 py-3 flex justify-between items-center;
+}
+
+.finished {
+    @apply border-l-4 border-l-red-500;
+}
+
+.btn {
+    @apply rounded px-2 py-1 bg-gray-200 hover:bg-red-500 hover:text-white;
+    &.btn-danger {
+        @apply bg-red-500 text-white hover:bg-red-700;
+    }
+}
+
+.nav-link {
+    @apply px-3 py-2 hover:text-red-400 active:text-red-700;
+}
+
+form {
+    @apply block w-full mt-2 mb-4 p-2;
+}
+
+input, select, textarea {
+    @apply block w-full mt-2 mb-4 p-1 border border-gray-300 bg-white;
+}
